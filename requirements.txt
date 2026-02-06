@@ -1,0 +1,16 @@
+# Python dependencies for Distributed Concurrency Control Project
+# Project: P15/1909/2022 - Michael Gatundu
+# Course: ICS319 - Distributed Systems
+
+# No external dependencies required!
+# This project uses only Python standard library:
+# - threading: Concurrency and synchronization
+# - time: Timing and delays
+# - logging: System logging
+# - enum: State enumerations
+# - typing: Type hints
+# - collections: defaultdict, deque
+# - unittest: Testing framework
+
+# For enhanced visualization (optional):
+# colorama==0.4.6  # Cross-platform colored terminal output
